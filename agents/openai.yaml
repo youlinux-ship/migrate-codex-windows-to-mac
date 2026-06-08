@@ -1,0 +1,4 @@
+interface:
+  display_name: "Migrate Codex Windows to Mac"
+  short_description: "Safely migrate Codex local data from Windows to Mac"
+  default_prompt: "Use $migrate-codex-windows-to-mac to migrate my Windows Codex conversations, projects, skills, and sidebar state to macOS."
